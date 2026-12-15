@@ -22,11 +22,11 @@ https://github.com/user-attachments/assets/70a51ae1-7e5b-4bb7-b0cf-edb1fff0f0f6
 
 **Get a nutrition report with a health badge**
 
-![Nutrition report with the dish name and nutrition table](screenshots/result-2.png)
+![Nutrition report with the dish name and nutrition table](screenshots/result-1.png)
 
 **See the verdict and tips to improve**
 
-![Health verdict and tips](screenshots/result-1.png)
+![Health verdict and tips](screenshots/result-2.png)
 
 ## Features
 
