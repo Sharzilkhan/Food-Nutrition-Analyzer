@@ -22,11 +22,11 @@ https://github.com/user-attachments/assets/70a51ae1-7e5b-4bb7-b0cf-edb1fff0f0f6
 
 **Get a nutrition report with a health badge**
 
-![Nutrition report with the dish name and nutrition table](screenshots/result-1.png)
+![Nutrition report with the dish name and nutrition table](screenshots/result-2.png)
 
 **See the verdict and tips to improve**
 
-![Health verdict and tips](screenshots/result-2.png)
+![Health verdict and tips](screenshots/result-1.png)
 
 ## Features
 
@@ -56,13 +56,13 @@ https://github.com/user-attachments/assets/70a51ae1-7e5b-4bb7-b0cf-edb1fff0f0f6
 ## Project structure
 
 ```
-plate-check/
+food-nutrition-analyzer/
 ├── app.py              # FastAPI app: routes, image prep, Gemini call
 ├── templates/
 │   └── index.html      # Single-page UI (HTML, CSS, JS)
 ├── screenshots/        # Images used in this README
 ├── requirements.txt    # Python dependencies
-├── .env.example        # Template for your API key
+├── .gitignore          # Keeps .env and caches out of Git
 └── README.md
 ```
 
@@ -79,8 +79,8 @@ plate-check/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/REPO_NAME.git
-   cd REPO_NAME
+   git clone https://github.com/Sharzilkhan/food-nutrition-analyzer.git
+   cd food-nutrition-analyzer
    ```
 
 2. **Create a virtual environment** (recommended)
@@ -105,7 +105,7 @@ plate-check/
 
 4. **Add your API key**
 
-   Copy `.env.example` to `.env` and paste your key after the `=` sign, with no quotes or spaces:
+   Create a new file named `.env` in the project folder (next to `app.py`) and add your key, with no quotes or spaces:
 
    ```
    GEMINI_API_KEY=your_key_here
@@ -161,10 +161,6 @@ The prompt is also in `app.py`. The page reads the "Health Verdict" heading and 
 ## Disclaimer
 
 Plate Check is for general information only and is **not medical or dietary advice**. For health conditions or a diet plan, speak to a doctor or a registered dietitian.
-
-## License
-
-Released under the [MIT License](LICENSE). Add a `LICENSE` file to the repository to match.
 
 ## Author
 
